@@ -1,0 +1,12 @@
+__pycache__/
+*.egg-info/
+*.py[cod]
+.venv/
+.ruff_cache/
+build/
+dist/
+*.mp4
+*.mov
+*.m4v
+*.mkv
+*.log
